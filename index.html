@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>André Cardoso Albuquerque | Linktree</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #0d1117;
+            --card-bg: #161b22;
+            --text-primary: #f0f6fc;
+            --text-secondary: #8b949e;
+            --accent-color: #58a6ff;
+            --button-hover: #1f2937;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            font-family: 'Inter', sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        /* Perfil */
+        .profile-container {
+            text-align: center;
+            margin-bottom: 32px;
+        }
+
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 3px solid var(--accent-color);
+            object-fit: cover;
+            margin-bottom: 16px;
+            box-shadow: 0 0 15px rgba(88, 166, 255, 0.3);
+        }
+
+        h1 {
+            font-size: 1.5rem;
+            margin: 8px 0;
+            font-weight: 700;
+        }
+
+        .subtitle {
+            color: var(--text-secondary);
+            font-size: 1rem;
+            margin-top: 4px;
+        }
+
+        /* Links */
+        .links-container {
+            width: 100%;
+            max-width: 400px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .link-card {
+            background-color: var(--card-bg);
+            border: 1px solid #30363d;
+            border-radius: 8px;
+            padding: 16px;
+            text-decoration: none;
+            color: var(--text-primary);
+            text-align: center;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .link-card:hover {
+            background-color: var(--button-hover);
+            border-color: var(--accent-color);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+        }
+
+        /* Rodapé */
+        footer {
+            margin-top: auto;
+            padding-top: 40px;
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+        }
+
+        /* Animação para o botão principal */
+        .featured {
+            border-color: var(--accent-color);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .featured::after {
+            content: "";
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(45deg, transparent, rgba(88, 166, 255, 0.1), transparent);
+            transform: rotate(45deg);
+            animation: shine 3s infinite;
+        }
+
+        @keyframes shine {
+            0% { left: -100%; }
+            100% { left: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-container">
+        <img src="https://github.com/acaandre.png" alt="André Cardoso Albuquerque" class="profile-img">
+        <h1>André Cardoso Albuquerque</h1>
+        <div class="subtitle">O melhor professor de TI</div>
+    </div>
+
+    <div class="links-container">
+        <a href="https://www.instagram.com/robotica_sustentavel" target="_blank" class="link-card featured">
+            🤖 Robótica Sustentável (Instagram)
+        </a>
+        
+        <a href="https://github.com/acaandre" target="_blank" class="link-card">
+            💻 Projetos e Repositórios (GitHub)
+        </a>
+
+        <a href="https://www.linkedin.com/in/andrecardosoa/?skipRedirect=true" target="_blank" class="link-card">
+            👔 Perfil Profissional (LinkedIn)
+        </a>
+    </div>
+
+    <footer>
+        © 2024 André Cardoso Albuquerque
+    </footer>
+
+</body>
+</html>
